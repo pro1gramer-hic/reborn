@@ -55,6 +55,9 @@ send('monitors', workspace.screens.map(o => ({
 const PLACE: &str = r"
 const window = workspace.windowList().find(w =>
     w.internalId.toString().replace(/[^0-9a-f]/gi, '').slice(0, 16).toLowerCase() === target.id);
+const show = r => r ? JSON.stringify({x: r.x, y: r.y, w: r.width, h: r.height}) : String(r);
+print('reborn found=' + (window !== undefined) + ' target=' + JSON.stringify(target));
+if (window) print('reborn class=' + window.resourceClass + ' moveable=' + window.moveable + ' resizeable=' + window.resizeable + ' frame=' + show(window.frameGeometry) + ' client=' + show(window.clientGeometry) + ' type=' + typeof window.frameGeometry + ' move=' + window.move + ' fullscreen=' + window.fullScreen + ' maximizeMode=' + window.maximizeMode);
 if (window) {
     if (target.desktop >= 0 && target.desktop < workspace.desktops.length) {
         window.desktops = [workspace.desktops[target.desktop]];
@@ -67,7 +70,11 @@ if (window) {
     wanted.y = target.y;
     wanted.width = target.width + frame.width - client.width;
     wanted.height = target.height + frame.height - client.height;
-    window.frameGeometry = wanted;
+    print('reborn wanted=' + show(wanted) + ' frame now=' + show(window.frameGeometry));
+    try { window.frameGeometry = wanted; } catch (e) { print('reborn error ' + e); }
+    print('reborn after=' + show(window.frameGeometry));
+    try { window.frameGeometry = {x: 10, y: 20, width: frame.width, height: frame.height}; } catch (e) { print('reborn error2 ' + e); }
+    print('reborn after literal=' + show(window.frameGeometry));
     if (target.maximized) {
         window.setMaximize(true, true);
     }
