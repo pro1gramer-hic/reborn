@@ -128,6 +128,7 @@ Merci à toutes les personnes qui améliorent reborn :
 - [@vashisht-k](https://github.com/vashisht-k) : la première contribution extérieure, des commandes correctement entre guillemets dans l'aperçu ([#83](https://github.com/pro1gramer-hic/reborn/pull/83)), puis les caractères de contrôle cachés affichés comme du texte ([#84](https://github.com/pro1gramer-hic/reborn/pull/84))
 - [@yxvsef](https://github.com/yxvsef) : la traduction espagnole du README ([#102](https://github.com/pro1gramer-hic/reborn/pull/102))
 - [@foundhack](https://github.com/foundhack) : MATE Terminal rouvert dans ses dossiers ([#105](https://github.com/pro1gramer-hic/reborn/pull/105)), les barres et le bureau laissés hors de l'instantané sous X11 ([#106](https://github.com/pro1gramer-hic/reborn/pull/106))
+- [@jordanwinner](https://github.com/jordanwinner) : les entrées de bureau illisibles ignorées ([#108](https://github.com/pro1gramer-hic/reborn/pull/108)), QTerminal rouvert dans ses dossiers ([#109](https://github.com/pro1gramer-hic/reborn/pull/109)), les commandes complétées dans bash, zsh et fish ([#114](https://github.com/pro1gramer-hic/reborn/pull/114))
 
 ## Licence
 
