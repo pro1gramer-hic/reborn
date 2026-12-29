@@ -2,10 +2,9 @@
 
 Traga a sua sessão do Linux de volta depois de qualquer falha, corte de energia ou desligamento forçado: os seus aplicativos, janelas, telas e áreas de trabalho, do jeito que você os deixou.
 
-> **Nota de tradução:** rascunho preparado com assistência de IA, ainda
-> **pendente de revisão por uma pessoa falante fluente de português** antes
-> de qualquer merge. Nenhuma revisão fluente foi feita até aqui, e este texto
-> não deve ser apresentado como revisado linha a linha por um falante fluente.
+> **Nota de tradução:** tradução preparada com assistência de IA.
+> Antes da incorporação, confirme a leitura desta versão linha a linha
+> por uma pessoa fluente em português.
 > [Read in English](../README.md)
 
 ![reborn trazendo uma sessão de volta depois de um corte de energia](demo.gif)
